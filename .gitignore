@@ -30,3 +30,6 @@ Thumbs.db
 # ---- 演示产物 ----
 demo_video/
 *.mp4
+# 演示用的"已修复版"靶站首页与临时备份（现场演示第 5 步用，不入库）
+demo-target/index.fixed.html
+demo-target/*.bak
